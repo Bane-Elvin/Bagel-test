@@ -1,0 +1,13 @@
+sample_id,dataset,task,text,source
+GQA-u000,GQA,understanding,Are there ipods or laptops in this image?,GQA/train_all_instructions
+GQA-u001,GQA,understanding,Where is the planter standing on?,GQA/train_all_instructions
+VQAv2-u000,VQAv2,understanding,What does the sign say?,VQAv2/vq_av2-train.arrow
+VQAv2-u001,VQAv2,understanding,Is this a roast beef sandwich?,VQAv2/vq_av2-train.arrow
+TextVQA-u000,TextVQA,understanding,what is included in this hit?,textvqa/train parquet
+TextVQA-u001,TextVQA,understanding,what is the km?,textvqa/train parquet
+DOCCI-g000,DOCCI,generation,A view from out the front of a windshield while driving down a highway. The highway is wide with four lanes angled slightly from the bottom of the frame to the right. The pavement is tan concrete with a solid yellow line delineating the left side of the road. The lanes are divided with wide dashed white lines. A rumble strip with horizontal ridges is on the shoulder. It is to the left of the solid yellow line. A concrete highway divider barrier goes from the bottom left corner toward the right background. A white vertical rectangular traffic sign with a black band on top is coming out of the b...,docci/docci_descriptions.jsonlines
+DOCCI-g001,DOCCI,generation,"A close up view of a school of identical fish swimming in different directions inside of a large glass aquarium, the glass seems to be curved which is causing some of the fish to become distorted. Behind the aquarium, to the left, is a white sign with several pictures and text on it, to the right of the sign is a thick cylindrical shaped black pillar.",docci/docci_descriptions.jsonlines
+BLIP3oS-g000,BLIP3o-short,generation,a photo of a purple razor,BLIP3o-60k/geneval_train.txt
+BLIP3oS-g001,BLIP3o-short,generation,a photo of a green wine glass,BLIP3o-60k/geneval_train.txt
+BLIP3oL-g000,BLIP3o-long,generation,"The image is a vibrant and colorful illustration featuring a central figure riding a unicorn. The central figure appears to be a witch, wearing a pointed hat and sunglasses, with long flowing hair. She is adorned in a colorful outfit with intricate patterns. Surrounding the central figure are various elements like planets, stars, and birds. The background is filled with swirling patterns and vivid colors, creating a dreamy and mystical atmosphere.",BLIP3o-60k/dalle3.txt
+BLIP3oL-g001,BLIP3o-long,generation,"An intimidating orc character, complete with pierced ears, jagged fangs, and an imposing visage, is depicted against a stormy, mountainous landscape; he urges viewers humorously with the phrase 'GRAB A PENCIL!'",BLIP3o-60k/dalle3.txt

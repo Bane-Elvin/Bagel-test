@@ -1,0 +1,20 @@
+{
+  "config": {
+    "imagenet_root": "/home/Datasets/imagenet-1k",
+    "model_path": "/home/elvin/Projects/Bagel-test/models/BAGEL-7B-MoT",
+    "split": "validation",
+    "class_index": 319,
+    "primary_name": "dragonfly",
+    "question": "What object category is shown in this image?",
+    "max_new_tokens": 16,
+    "top_k": 10,
+    "mode": 1
+  },
+  "sample": {
+    "sample_index": 387,
+    "source_parquet": "/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet",
+    "saved_image_path": "outputs/bagel_imagenet_understanding_decoder_probe_319/selected_sample_319_dragonfly.png"
+  },
+  "generated_text": "The object category shown in this image is an insect. Specifically, it is a",
+  "num_decode_steps": 16
+}

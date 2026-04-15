@@ -1,0 +1,31 @@
+group,term,text,x,y
+animal,cat,cat,-3.3326578,5.8321843
+animal,dog,dog,-0.8052317,10.331185
+animal,horse,horse,5.19664,10.226083
+animal,rabbit,rabbit,-7.1668134,7.259303
+animal,lion,lion,7.453378,19.000957
+animal,tiger,tiger,-8.362294,-15.234479
+animal,elephant,elephant,4.302315,-19.949219
+animal,monkey,monkey,-9.61511,12.674504
+animal,deer,deer,8.165672,15.669826
+animal,dolphin,dolphin,-4.6970215,-17.05635
+plant,rose,rose,9.637418,10.794159
+plant,sunflower,sunflower,-1.1861111,-21.512562
+plant,tulip,tulip,1.7570812,-24.984762
+plant,oak tree,oak tree,12.439618,-20.129438
+plant,pine tree,pine tree,15.243046,-18.437105
+plant,cactus,cactus,-8.776927,-19.023766
+plant,bamboo,bamboo,-4.323619,-23.539997
+plant,fern,fern,13.05364,16.231752
+plant,moss,moss,-3.636899,-13.403116
+plant,maple tree,maple tree,9.615599,-26.54346
+furniture,chair,chair,5.3770657,6.6685195
+furniture,table,table,-16.209272,11.741383
+furniture,sofa,sofa,4.735173,-12.89542
+furniture,bed,bed,3.9700446,15.274152
+furniture,desk,desk,-11.374093,9.723223
+furniture,cabinet,cabinet,-13.117806,-16.768639
+furniture,bookshelf,bookshelf,-12.395492,3.1106832
+furniture,dresser,dresser,1.6113236,-8.387554
+furniture,stool,stool,0.74473315,-12.885771
+furniture,bench,bench,-5.854541,10.646087

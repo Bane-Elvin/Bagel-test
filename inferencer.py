@@ -27,6 +27,16 @@ class InterleaveInferencer:
         self.vae_transform = vae_transform
         self.vit_transform = vit_transform
         self.new_token_ids = new_token_ids
+
+    def _model_device(self):
+        return next(self.model.parameters()).device
+
+    def _move_generation_input(self, generation_input):
+        device = self._model_device()
+        for key, value in generation_input.items():
+            if torch.is_tensor(value):
+                generation_input[key] = value.to(device)
+        return generation_input
         
     def init_gen_context(self): 
         gen_context = {
@@ -50,6 +60,7 @@ class InterleaveInferencer:
             tokenizer=self.tokenizer, 
             new_token_ids=self.new_token_ids,
         )
+        generation_input = self._move_generation_input(generation_input)
 
         past_key_values = self.model.forward_cache_update_text(past_key_values, **generation_input)        
         gen_context['kv_lens'] = kv_lens
@@ -76,6 +87,7 @@ class InterleaveInferencer:
                 transforms=self.vae_transform, 
                 new_token_ids=self.new_token_ids,
             )
+            generation_input = self._move_generation_input(generation_input)
             past_key_values = self.model.forward_cache_update_vae(self.vae_model, past_key_values, **generation_input)
         
         if vit:
@@ -87,6 +99,7 @@ class InterleaveInferencer:
                 transforms=self.vit_transform, 
                 new_token_ids=self.new_token_ids,
             )
+            generation_input = self._move_generation_input(generation_input)
             past_key_values = self.model.forward_cache_update_vit(past_key_values, **generation_input)
 
         gen_context['kv_lens'] = kv_lens
@@ -123,6 +136,7 @@ class InterleaveInferencer:
             image_sizes=[image_shape], 
             new_token_ids=self.new_token_ids,
         ) 
+        generation_input = self._move_generation_input(generation_input)
         
         # text cfg
         cfg_text_past_key_values = cfg_text_precontext['past_key_values']
@@ -133,6 +147,7 @@ class InterleaveInferencer:
             curr_rope=ropes_cfg, 
             image_sizes=[image_shape], 
         )
+        generation_input_cfg_text = self._move_generation_input(generation_input_cfg_text)
 
         # img cfg
         cfg_img_past_key_values = cfg_img_precontext['past_key_values']
@@ -143,6 +158,7 @@ class InterleaveInferencer:
             curr_rope=ropes_cfg, 
             image_sizes=[image_shape], 
         )
+        generation_input_cfg_img = self._move_generation_input(generation_input_cfg_img)
 
         unpacked_latent = self.model.generate_image(
             past_key_values=past_key_values,
@@ -192,6 +208,7 @@ class InterleaveInferencer:
         ropes = gen_context['ropes']
 
         generation_input = self.model.prepare_start_tokens(kv_lens, ropes, self.new_token_ids)
+        generation_input = self._move_generation_input(generation_input)
         unpacked_latent = self.model.generate_text(
             past_key_values=past_key_values,
             max_length=max_length,

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "imagenet_root": "/home/Datasets/imagenet-1k",
+    "model_path": "/home/Models/Janus-Pro-1B",
+    "split": "validation",
+    "class_index": 829,
+    "primary_name": "streetcar",
+    "related_aliases": [
+      "streetcar",
+      "tram",
+      "tramcar",
+      "trolley",
+      "trolley car"
+    ],
+    "distractor_labels": [
+      "banana",
+      "apron",
+      "flamingo"
+    ],
+    "target_alias_count": 5,
+    "num_distractors": 3,
+    "stages": [
+      "input",
+      "output"
+    ],
+    "device": "cuda:0",
+    "dtype": "auto"
+  },
+  "sample": {
+    "sample_index": 2363,
+    "source_parquet": "/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet",
+    "saved_image_path": "outputs/janus_pro_imagenet_core_token_heatmap_run/selected_sample_829_streetcar.png"
+  },
+  "counts": {
+    "input": {
+      "num_items": 9,
+      "num_related_aliases": 5,
+      "num_distractors": 3
+    },
+    "output": {
+      "num_items": 9,
+      "num_related_aliases": 5,
+      "num_distractors": 3
+    }
+  }
+}

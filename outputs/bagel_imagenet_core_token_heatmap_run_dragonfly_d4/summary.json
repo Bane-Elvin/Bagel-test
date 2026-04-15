@@ -1,0 +1,49 @@
+{
+  "config": {
+    "imagenet_root": "/home/Datasets/imagenet-1k",
+    "model_path": "/home/elvin/Projects/Bagel-test/models/BAGEL-7B-MoT",
+    "split": "validation",
+    "class_index": 319,
+    "primary_name": "dragonfly",
+    "related_aliases": [
+      "dragonfly",
+      "darning needle",
+      "devil's darning needle",
+      "sewing needle",
+      "snake feeder",
+      "snake doctor",
+      "mosquito hawk",
+      "skeeter hawk"
+    ],
+    "distractor_labels": [
+      "banana",
+      "apron",
+      "flamingo",
+      "school bus"
+    ],
+    "target_alias_count": 8,
+    "num_distractors": 4,
+    "mode": 1,
+    "stages": [
+      "input",
+      "output"
+    ]
+  },
+  "sample": {
+    "sample_index": 387,
+    "source_parquet": "/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet",
+    "saved_image_path": "outputs/bagel_imagenet_core_token_heatmap_run_dragonfly_d4/selected_sample_319_dragonfly.png"
+  },
+  "counts": {
+    "input": {
+      "num_items": 13,
+      "num_related_aliases": 8,
+      "num_distractors": 4
+    },
+    "output": {
+      "num_items": 13,
+      "num_related_aliases": 8,
+      "num_distractors": 4
+    }
+  }
+}

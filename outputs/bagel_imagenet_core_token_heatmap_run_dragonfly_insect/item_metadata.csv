@@ -1,0 +1,14 @@
+kind,label,alias_text,group,sample_index,source_parquet
+image,image:387,,image,387,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet
+label_text,dragonfly,dragonfly,related_alias,-1,
+label_text,darning needle,darning needle,related_alias,-1,
+label_text,devil's darning needle,devil's darning needle,related_alias,-1,
+label_text,sewing needle,sewing needle,related_alias,-1,
+label_text,snake feeder,snake feeder,related_alias,-1,
+label_text,snake doctor,snake doctor,related_alias,-1,
+label_text,mosquito hawk,mosquito hawk,related_alias,-1,
+label_text,skeeter hawk,skeeter hawk,related_alias,-1,
+label_text,banana,banana,distractor_label,-1,
+label_text,apron,apron,distractor_label,-1,
+label_text,flamingo,flamingo,distractor_label,-1,
+label_text,insect,insect,semantic_control,-1,

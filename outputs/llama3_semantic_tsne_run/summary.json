@@ -1,0 +1,31 @@
+{
+  "config": {
+    "model_path": "/home/Models/Meta-Llama-3-8B",
+    "template": "{}",
+    "stages": "input,output"
+  },
+  "results": {
+    "input": {
+      "num_terms": 30,
+      "groups": [
+        "animal",
+        "furniture",
+        "plant"
+      ],
+      "mean_same_group_cosine": 0.0931169616955298,
+      "mean_diff_group_cosine": 0.07857753745435427,
+      "same_minus_diff_gap": 0.014539424241175533
+    },
+    "output": {
+      "num_terms": 30,
+      "groups": [
+        "animal",
+        "furniture",
+        "plant"
+      ],
+      "mean_same_group_cosine": 0.7766100391193672,
+      "mean_diff_group_cosine": 0.7557009846965472,
+      "same_minus_diff_gap": 0.020909054422819984
+    }
+  }
+}

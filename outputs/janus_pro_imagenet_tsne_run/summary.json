@@ -1,0 +1,398 @@
+{
+  "config": {
+    "imagenet_root": "/home/Datasets/imagenet-1k",
+    "model_path": "/home/Models/Janus-Pro-1B",
+    "split": "validation",
+    "num_classes": 20,
+    "samples_per_class": 1,
+    "label_template": "{}",
+    "text_embedding_mode": "input",
+    "stages": "input,output"
+  },
+  "results": {
+    "input": {
+      "num_images": 20,
+      "num_classes": 20,
+      "image_to_label_top1_accuracy": 0.2,
+      "mean_same_label_cosine": 0.06909495312720537,
+      "mean_different_label_cosine": 0.05363955937546531,
+      "same_minus_different_gap": 0.015455393751740064,
+      "all_same_label_cosines": [
+        0.1120866909623146,
+        0.07028113305568695,
+        0.06819002330303192,
+        0.07265343517065048,
+        0.10534356534481049,
+        -0.03178170323371887,
+        0.04426736384630203,
+        0.06972555816173553,
+        0.08519868552684784,
+        0.04294252023100853,
+        0.11137057840824127,
+        0.055652353912591934,
+        0.06290502846240997,
+        0.06972769647836685,
+        0.07922910153865814,
+        0.08113428950309753,
+        0.08594653755426407,
+        0.05507386848330498,
+        0.06971278786659241,
+        0.07223954796791077
+      ],
+      "per_image": [
+        {
+          "sample_index": 53,
+          "label": 60,
+          "class_name": "night snake",
+          "predicted_class_name": "night snake",
+          "true_label_score": 0.1120866909623146,
+          "best_score": 0.1120866909623146
+        },
+        {
+          "sample_index": 278,
+          "label": 136,
+          "class_name": "European gallinule",
+          "predicted_class_name": "bison",
+          "true_label_score": 0.07028113305568695,
+          "best_score": 0.07770644873380661
+        },
+        {
+          "sample_index": 2864,
+          "label": 150,
+          "class_name": "sea lion",
+          "predicted_class_name": "bison",
+          "true_label_score": 0.06819002330303192,
+          "best_score": 0.09523955732584
+        },
+        {
+          "sample_index": 468,
+          "label": 314,
+          "class_name": "cockroach",
+          "predicted_class_name": "schooner",
+          "true_label_score": 0.07265343517065048,
+          "best_score": 0.0922011137008667
+        },
+        {
+          "sample_index": 789,
+          "label": 347,
+          "class_name": "bison",
+          "predicted_class_name": "bison",
+          "true_label_score": 0.10534356534481049,
+          "best_score": 0.10534356534481049
+        },
+        {
+          "sample_index": 1353,
+          "label": 390,
+          "class_name": "eel",
+          "predicted_class_name": "bison",
+          "true_label_score": -0.03178170323371887,
+          "best_score": 0.09077747166156769
+        },
+        {
+          "sample_index": 253,
+          "label": 395,
+          "class_name": "gar",
+          "predicted_class_name": "schooner",
+          "true_label_score": 0.04426736384630203,
+          "best_score": 0.08404572308063507
+        },
+        {
+          "sample_index": 710,
+          "label": 411,
+          "class_name": "apron",
+          "predicted_class_name": "schooner",
+          "true_label_score": 0.06972555816173553,
+          "best_score": 0.08796749264001846
+        },
+        {
+          "sample_index": 1102,
+          "label": 414,
+          "class_name": "backpack",
+          "predicted_class_name": "schooner",
+          "true_label_score": 0.08519868552684784,
+          "best_score": 0.0976460725069046
+        },
+        {
+          "sample_index": 874,
+          "label": 548,
+          "class_name": "entertainment center",
+          "predicted_class_name": "schooner",
+          "true_label_score": 0.04294252023100853,
+          "best_score": 0.08470173925161362
+        },
+        {
+          "sample_index": 2624,
+          "label": 567,
+          "class_name": "frying pan",
+          "predicted_class_name": "frying pan",
+          "true_label_score": 0.11137057840824127,
+          "best_score": 0.11137057840824127
+        },
+        {
+          "sample_index": 88,
+          "label": 623,
+          "class_name": "letter opener",
+          "predicted_class_name": "apron",
+          "true_label_score": 0.055652353912591934,
+          "best_score": 0.078675776720047
+        },
+        {
+          "sample_index": 1182,
+          "label": 701,
+          "class_name": "parachute",
+          "predicted_class_name": "bison",
+          "true_label_score": 0.06290502846240997,
+          "best_score": 0.08666381239891052
+        },
+        {
+          "sample_index": 661,
+          "label": 749,
+          "class_name": "quill",
+          "predicted_class_name": "schooner",
+          "true_label_score": 0.06972769647836685,
+          "best_score": 0.09133993089199066
+        },
+        {
+          "sample_index": 519,
+          "label": 765,
+          "class_name": "rocking chair",
+          "predicted_class_name": "rocking chair",
+          "true_label_score": 0.07922910153865814,
+          "best_score": 0.07922910153865814
+        },
+        {
+          "sample_index": 343,
+          "label": 780,
+          "class_name": "schooner",
+          "predicted_class_name": "sunglass",
+          "true_label_score": 0.08113428950309753,
+          "best_score": 0.08400607109069824
+        },
+        {
+          "sample_index": 49,
+          "label": 830,
+          "class_name": "stretcher",
+          "predicted_class_name": "bison",
+          "true_label_score": 0.08594653755426407,
+          "best_score": 0.0892411470413208
+        },
+        {
+          "sample_index": 1081,
+          "label": 836,
+          "class_name": "sunglass",
+          "predicted_class_name": "schooner",
+          "true_label_score": 0.05507386848330498,
+          "best_score": 0.08459952473640442
+        },
+        {
+          "sample_index": 164,
+          "label": 954,
+          "class_name": "banana",
+          "predicted_class_name": "bison",
+          "true_label_score": 0.06971278786659241,
+          "best_score": 0.09120334684848785
+        },
+        {
+          "sample_index": 455,
+          "label": 994,
+          "class_name": "stinkhorn",
+          "predicted_class_name": "backpack",
+          "true_label_score": 0.07223954796791077,
+          "best_score": 0.0738941952586174
+        }
+      ]
+    },
+    "output": {
+      "num_images": 20,
+      "num_classes": 20,
+      "image_to_label_top1_accuracy": 0.05,
+      "mean_same_label_cosine": 0.21490063797682524,
+      "mean_different_label_cosine": 0.22665334038534446,
+      "same_minus_different_gap": -0.011752702408519222,
+      "all_same_label_cosines": [
+        0.4532352387905121,
+        0.26687681674957275,
+        0.1739339977502823,
+        0.31337177753448486,
+        0.20059023797512054,
+        -0.08899970352649689,
+        0.22739943861961365,
+        0.15676677227020264,
+        0.11675441265106201,
+        0.2531181573867798,
+        0.28006863594055176,
+        0.1884145587682724,
+        0.2065388560295105,
+        0.18185439705848694,
+        0.16886329650878906,
+        0.23766501247882843,
+        0.30635300278663635,
+        0.021130960434675217,
+        0.34788942337036133,
+        0.28618746995925903
+      ],
+      "per_image": [
+        {
+          "sample_index": 53,
+          "label": 60,
+          "class_name": "night snake",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.4532352387905121,
+          "best_score": 0.48940929770469666
+        },
+        {
+          "sample_index": 278,
+          "label": 136,
+          "class_name": "European gallinule",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.26687681674957275,
+          "best_score": 0.26687681674957275
+        },
+        {
+          "sample_index": 2864,
+          "label": 150,
+          "class_name": "sea lion",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.1739339977502823,
+          "best_score": 0.23459303379058838
+        },
+        {
+          "sample_index": 468,
+          "label": 314,
+          "class_name": "cockroach",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.31337177753448486,
+          "best_score": 0.4841545522212982
+        },
+        {
+          "sample_index": 789,
+          "label": 347,
+          "class_name": "bison",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.20059023797512054,
+          "best_score": 0.31158584356307983
+        },
+        {
+          "sample_index": 1353,
+          "label": 390,
+          "class_name": "eel",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": -0.08899970352649689,
+          "best_score": 0.45240771770477295
+        },
+        {
+          "sample_index": 253,
+          "label": 395,
+          "class_name": "gar",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.22739943861961365,
+          "best_score": 0.4583476781845093
+        },
+        {
+          "sample_index": 710,
+          "label": 411,
+          "class_name": "apron",
+          "predicted_class_name": "night snake",
+          "true_label_score": 0.15676677227020264,
+          "best_score": 0.40972501039505005
+        },
+        {
+          "sample_index": 1102,
+          "label": 414,
+          "class_name": "backpack",
+          "predicted_class_name": "night snake",
+          "true_label_score": 0.11675441265106201,
+          "best_score": 0.3191686272621155
+        },
+        {
+          "sample_index": 874,
+          "label": 548,
+          "class_name": "entertainment center",
+          "predicted_class_name": "night snake",
+          "true_label_score": 0.2531181573867798,
+          "best_score": 0.4061982035636902
+        },
+        {
+          "sample_index": 2624,
+          "label": 567,
+          "class_name": "frying pan",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.28006863594055176,
+          "best_score": 0.34441643953323364
+        },
+        {
+          "sample_index": 88,
+          "label": 623,
+          "class_name": "letter opener",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.1884145587682724,
+          "best_score": 0.38381463289260864
+        },
+        {
+          "sample_index": 1182,
+          "label": 701,
+          "class_name": "parachute",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.2065388560295105,
+          "best_score": 0.2918253242969513
+        },
+        {
+          "sample_index": 661,
+          "label": 749,
+          "class_name": "quill",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.18185439705848694,
+          "best_score": 0.518364429473877
+        },
+        {
+          "sample_index": 519,
+          "label": 765,
+          "class_name": "rocking chair",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.16886329650878906,
+          "best_score": 0.2749035060405731
+        },
+        {
+          "sample_index": 343,
+          "label": 780,
+          "class_name": "schooner",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.23766501247882843,
+          "best_score": 0.3791521191596985
+        },
+        {
+          "sample_index": 49,
+          "label": 830,
+          "class_name": "stretcher",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.30635300278663635,
+          "best_score": 0.3901732265949249
+        },
+        {
+          "sample_index": 1081,
+          "label": 836,
+          "class_name": "sunglass",
+          "predicted_class_name": "night snake",
+          "true_label_score": 0.021130960434675217,
+          "best_score": 0.12416348606348038
+        },
+        {
+          "sample_index": 164,
+          "label": 954,
+          "class_name": "banana",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.34788942337036133,
+          "best_score": 0.5699343085289001
+        },
+        {
+          "sample_index": 455,
+          "label": 994,
+          "class_name": "stinkhorn",
+          "predicted_class_name": "European gallinule",
+          "true_label_score": 0.28618746995925903,
+          "best_score": 0.3420330882072449
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "config": {
+    "model_path": "/home/Models/Janus-Pro-1B",
+    "seed": 42,
+    "samples_per_dataset": 5,
+    "understanding_datasets": [
+      "GQA",
+      "VQAv2",
+      "TextVQA"
+    ],
+    "generation_datasets": [
+      "DOCCI",
+      "BLIP3o-short",
+      "BLIP3o-long"
+    ],
+    "device": "cuda:0",
+    "dtype": "auto"
+  },
+  "counts": {
+    "understanding_samples": 15,
+    "generation_samples": 15,
+    "total_samples": 30
+  }
+}

@@ -1,0 +1,41 @@
+kind,class_name,label,sample_index,source_parquet,x,y
+image,night snake,60,53,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,92.33103,-59.33672
+image,European gallinule,136,278,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,89.79002,-75.91807
+image,sea lion,150,2864,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,64.04197,-74.76279
+image,cockroach,314,468,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,61.86059,-37.508095
+image,bison,347,789,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,77.4086,-85.98159
+image,eel,390,1353,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,68.9953,-53.641216
+image,gar,395,253,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,74.85019,-67.09415
+image,apron,411,710,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,22.294588,-83.898254
+image,backpack,414,1102,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,30.885067,-72.846855
+image,entertainment center,548,874,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,13.286772,-61.30869
+image,frying pan,567,2624,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,66.946495,-27.364382
+image,letter opener,623,88,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,40.417583,-58.881172
+image,parachute,701,1182,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,37.815384,-24.574335
+image,quill,749,661,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,46.244736,-48.211258
+image,rocking chair,765,519,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,22.364714,-54.377117
+image,schooner,780,343,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,24.393234,-32.01161
+image,stretcher,830,49,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,32.054443,-89.457184
+image,sunglass,836,1081,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,49.415665,-88.89422
+image,banana,954,164,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,86.59918,-36.88544
+image,stinkhorn,994,455,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet,79.72268,-52.147324
+label_text,European gallinule,-1,-1,,-52.12838,43.209187
+label_text,apron,-1,-1,,-27.129704,96.74529
+label_text,backpack,-1,-1,,-67.78713,70.26796
+label_text,banana,-1,-1,,-16.110346,89.69283
+label_text,bison,-1,-1,,-18.504854,68.51345
+label_text,cockroach,-1,-1,,-28.854513,25.00704
+label_text,eel,-1,-1,,-68.61069,45.31512
+label_text,entertainment center,-1,-1,,-79.70562,74.36965
+label_text,frying pan,-1,-1,,-4.9185543,72.30713
+label_text,gar,-1,-1,,-49.102352,89.96727
+label_text,letter opener,-1,-1,,-12.644407,40.693516
+label_text,night snake,-1,-1,,-51.11266,12.329058
+label_text,parachute,-1,-1,,-30.614681,80.36791
+label_text,quill,-1,-1,,-5.359987,3.3686287
+label_text,rocking chair,-1,-1,,-27.864914,44.988033
+label_text,schooner,-1,-1,,-30.530285,65.415405
+label_text,sea lion,-1,-1,,-55.958736,21.984848
+label_text,stinkhorn,-1,-1,,-49.605927,63.303543
+label_text,stretcher,-1,-1,,-45.0688,72.10775
+label_text,sunglass,-1,-1,,-36.40341,9.197334

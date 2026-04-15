@@ -1,0 +1,23 @@
+{
+  "config": {
+    "model_path": "/home/elvin/Projects/Bagel-test/models/BAGEL-7B-MoT",
+    "seed": 42,
+    "mode": 1,
+    "samples_per_dataset": 10,
+    "understanding_datasets": [
+      "GQA",
+      "VQAv2",
+      "TextVQA"
+    ],
+    "generation_datasets": [
+      "DOCCI",
+      "BLIP3o-short",
+      "BLIP3o-long"
+    ]
+  },
+  "counts": {
+    "understanding_samples": 30,
+    "generation_samples": 30,
+    "total_samples": 60
+  }
+}

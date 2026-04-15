@@ -1,0 +1,45 @@
+{
+  "config": {
+    "imagenet_root": "/home/Datasets/imagenet-1k",
+    "model_path": "/home/Models/Janus-Pro-1B",
+    "split": "validation",
+    "class_index": 319,
+    "primary_name": "dragonfly",
+    "related_aliases": [
+      "dragonfly",
+      "darning needle",
+      "devil's darning needle",
+      "sewing needle",
+      "snake feeder",
+      "snake doctor",
+      "mosquito hawk",
+      "skeeter hawk"
+    ],
+    "distractor_labels": [],
+    "target_alias_count": 8,
+    "num_distractors": 0,
+    "stages": [
+      "input",
+      "output"
+    ],
+    "device": "cuda:0",
+    "dtype": "auto"
+  },
+  "sample": {
+    "sample_index": 387,
+    "source_parquet": "/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet",
+    "saved_image_path": "outputs/janus_pro_imagenet_core_token_heatmap_run_dragonfly/selected_sample_319_dragonfly.png"
+  },
+  "counts": {
+    "input": {
+      "num_items": 9,
+      "num_related_aliases": 8,
+      "num_distractors": 0
+    },
+    "output": {
+      "num_items": 9,
+      "num_related_aliases": 8,
+      "num_distractors": 0
+    }
+  }
+}

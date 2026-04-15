@@ -1,0 +1,10 @@
+kind,label,alias_text,group,sample_index,source_parquet
+image,image:2363,,image,2363,/home/Datasets/imagenet-1k/data/validation-00000-of-00014.parquet
+label_text,streetcar,streetcar,related_alias,-1,
+label_text,tram,tram,related_alias,-1,
+label_text,tramcar,tramcar,related_alias,-1,
+label_text,trolley,trolley,related_alias,-1,
+label_text,trolley car,trolley car,related_alias,-1,
+label_text,banana,banana,distractor_label,-1,
+label_text,apron,apron,distractor_label,-1,
+label_text,flamingo,flamingo,distractor_label,-1,
